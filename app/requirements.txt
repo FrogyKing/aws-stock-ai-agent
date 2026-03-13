@@ -1,0 +1,30 @@
+# FastAPI and Web server
+fastapi>=0.111.0
+uvicorn>=0.30.1
+pydantic>=2.7.4
+pydantic-settings>=2.3.4
+sse-starlette>=2.1.2
+
+# AWS Integration
+boto3>=1.34.131
+botocore>=1.34.131
+
+# Agents and LLM (LangChain & LangGraph)
+langchain>=0.2.6
+langchain-aws>=0.1.16
+langchain-community>=0.2.6
+langgraph>=0.1.4
+
+# Observability
+langfuse>=2.37.0
+
+# Vector DB (Local) & Embeddings
+chromadb>=0.5.3
+pypdf>=4.2.0
+sentence-transformers>=3.0.1
+
+# Tools (Finance)
+yfinance>=0.2.40
+
+# Auth (JWT parsing)
+python-jose>=3.3.0
